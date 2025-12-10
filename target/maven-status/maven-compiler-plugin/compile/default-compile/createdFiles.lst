@@ -1,0 +1,4 @@
+com/rest/demo/service/RestServices.class
+com/rest/demo/TemplateApplication.class
+com/rest/demo/config/RestConfig.class
+com/rest/demo/controller/Controller.class
